@@ -1,6 +1,6 @@
 1. Pythonic Getter setter implementation.
 2. Returns a property attribute.
-3. `property(fget=None, fset=None, fdel=None, doc=None)` If c is an instance of C, c.x will invoke the getter, c.x = value will invoke the setter and del c.x the deleter.
+3. `property(fget=None, fset=None, fdel=None, doc=None)`
 
 ```python
 # EXAMPLE
@@ -19,6 +19,7 @@ class C:
         del self._x
 
     x = property(getx, setx, delx, "I'm the 'x' property.")
+# If c is an instance of C, c.x will invoke the getter, c.x = value will invoke the setter and del c.x the deleter.
 
 # USAGE
 
