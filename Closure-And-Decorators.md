@@ -1,8 +1,7 @@
-
+* Closures returns another functions.
 * Functions Are Objects too
 * Python functions are **First Class Objects**
 * Closures/generators remembers values in enclosing scopes regardless of whether those scopes are still present in memory.
-* Closures returns another functions.
 
 ```python
 
