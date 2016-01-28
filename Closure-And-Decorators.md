@@ -2,6 +2,8 @@
 * Functions Are Objects too
 * Python functions are **First Class Objects**
 * Closures/generators remembers values in enclosing scopes regardless of whether those scopes are still present in memory.
+* **@classmethod** and **@staticmethod** are default decorators provided by python
+* 2 major implementations of Decorators **Function Decorator** and **Class Decorator**
 
 ```python
 
