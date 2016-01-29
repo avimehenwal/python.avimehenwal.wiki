@@ -1,6 +1,8 @@
 - **Inheritance** `is-a` relationship
 - **Composition** `has-a` relationship
 
+In computer science, function composition (not to be confused with object composition) is an act or mechanism to combine simple functions to build more complicated ones. Like the usual composition of functions in mathematics, the result of each function is passed as the argument of the next, and the result of the last one is the result of the whole.
+
 When you are doing this kind of specialization, there are three ways that the parent and child classes can interact:
 
 1. Actions on the child imply an action on the parent.
