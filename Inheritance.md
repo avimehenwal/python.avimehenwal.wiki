@@ -1,3 +1,6 @@
+- **Inheritance** `is-a` relationship
+- **Composition** `has-a` relationship
+
 When you are doing this kind of specialization, there are three ways that the parent and child classes can interact:
 
 1. Actions on the child imply an action on the parent.
