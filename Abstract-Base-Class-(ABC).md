@@ -14,8 +14,10 @@ class Base(metaclass=ABCMeta):
 class Concrete(Base):
     def foo(self):
         pass
-```
+
 # We forget to declare `bar`().
+```
+
 This still behaves as expected and creates the correct class hierarchy.
 
 ``` python
