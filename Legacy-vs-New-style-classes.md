@@ -1,4 +1,4 @@
-The crucial difference between resolution order for legacy vs new-style classes comes when the same ancestor class occurs more than once in the "naive", depth-first approach -- e.g., consider a **diamond inheritance** case:
+The crucial difference between **resolution order MRO** for legacy vs new-style classes comes when the same ancestor class occurs more than once in the "naive", depth-first approach -- e.g., consider a **diamond inheritance** case:
 
 ``` python
 >>> class A: x = 'a'
