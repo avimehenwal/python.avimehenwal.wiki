@@ -38,3 +38,6 @@ here, new-style, the order is:
 with A forced to come in resolution order only once and after all of its subclasses, so that overrides (i.e., C's override of member x) actually work sensibly.
 
 It's one of the reasons that old-style classes should be avoided: multiple inheritance with "diamond-like" patterns just doesn't work sensibly with them, while it does with new-style.
+
+[Understanding Python MRO - Class search path](http://makina-corpus.com/blog/metier/2014/python-tutorial-understanding-python-mro-class-search-path)
+[Giodo's Blog: The History of Python](http://python-history.blogspot.in/2010/06/method-resolution-order.html)
