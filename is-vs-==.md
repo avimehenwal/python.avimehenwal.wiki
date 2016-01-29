@@ -1,3 +1,5 @@
+##### Comparison Operators (Binary)
+
 > For all built-in Python objects (like strings, lists, dicts, functions, etc.),
 
 - `if x is y, then x==y` is `True`.
