@@ -76,10 +76,25 @@ b 2
 {'b': 2, 'a': 1, 'msg': 'mehenwal'}
 
 ######################################## CLASS DECORATORS
-class Decorator(object):
-    def __init__(self, arg1):   # runs when decorator call is seen
-        self.arg1 = arg1
-        
-    def __call__(self):         # runs when decorator is called after 1st time
-        pass
+class cd(object):
+    def __init__(self, a):
+        print('__init__')
+        self.fn = a
+        print(self.fn)
+        self.fn()
+    def __call__(self):
+        print('__call__')
+        self.fn()
+
+@cd
+def hello():           # cd.__init__ gets executed
+    print('hello')
+hello()                # cd.__call__ gets executed
+
+>>> 
+__init__
+<function hello at 0x105585400>
+hello
+__call__
+hello
 ```
