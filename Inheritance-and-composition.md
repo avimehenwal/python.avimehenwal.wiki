@@ -14,6 +14,16 @@ class Teenager(Person):
         super(Teenager, self).__init__(name, phone)  # More pythonic
         #Person.__init__(self, name, phone)          # Works the same way as super()
         self.website=website
+
+
+class Base(object):
+    def __init__(self, foo):
+        print 'Base'
+class Derived(Base):
+    pass
+
+Derived()              # TypeError
+Derived(42)            # prints Base
 ```
 
 In computer science, function composition (not to be confused with object composition) is an act or mechanism to combine simple functions to build more complicated ones. Like the usual composition of functions in mathematics, the result of each function is passed as the argument of the next, and the result of the last one is the result of the whole.
