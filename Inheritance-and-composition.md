@@ -9,7 +9,6 @@ class Person(object):
         self.phone = phone
 class Teenager(Person):
     def __init__(self, name, phone, website):
-
         super(Teenager, self).__init__(name, phone)  # More pythonic
         #Person.__init__(self, name, phone)          # Works the same way as super()
         self.website=website
