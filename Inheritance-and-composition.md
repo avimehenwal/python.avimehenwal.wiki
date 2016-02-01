@@ -1,11 +1,13 @@
 - **Inheritance** `is-a` relationship
 - **Composition** `has-a` relationship
-- Attributes in Python are not inherited when they are defined in the constructor and parent class constructor is not called, unless you do all of it manually:
+- **Instance Attributes** in Python are not inherited when they are defined in the constructor and parent class constructor is not called, unless you do all of it manually. Simply because they don't exist when the class is created, unless there's no __init__ in the derived class
+- Derived class will automatically have all **Class Attributes** 
 
 ``` python
 class Person(object):
+    id = 'some_id'                       # Class Attribute
     def __init__(self, name, phone):
-        self.name = name
+        self.name = name                 # Instance Attribute
         self.phone = phone
 class Teenager(Person):
     def __init__(self, name, phone, website):
