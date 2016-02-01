@@ -74,4 +74,12 @@ a 1
 msg mehenwal
 b 2
 {'b': 2, 'a': 1, 'msg': 'mehenwal'}
+
+######################################## CLASS DECORATORS
+class Decorator(object):
+    def __init__(self, arg1):   # runs when decorator call is seen
+        self.arg1 = arg1
+        
+    def __call__(self):         # runs when decorator is called after 1st time
+        pass
 ```
