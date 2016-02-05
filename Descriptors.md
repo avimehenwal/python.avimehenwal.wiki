@@ -18,3 +18,33 @@ A descriptor is an object that defines at least one of:
 - __get__()
 - __set__()
 - __delete__()
+
+#### Slots
+- __slots__ = ['x', 'y']
+- ways to restricting the attributes a class can have
+- slots prevent instances to have __dict__
+- classes with __slots__ do have access to __dict__
+
+Advantages:
+
+1. Efficiency
+2. Faster access
+3. Lower occupancy
+4. lots and lots of instances for the same class
+
+- Can't stop user from adding attributes to __dict__ (security issue)
+
+property object are quiet similar to descriptors. Another way of doing this. With property we pass a getter and setter.
+
+##### how to choose between descriptors and property
+- Property works best when they know about the class
+- Descriptors are general
+- Descriptors when behaviour differs for classes and instances
+
+- Data Model Reference
+- Descriptor HowTo Guide
+- Guido's History of Python blog
+- Good example in Django
+- hybrid attributes in SQLAlchemy
+- Tools/demo/eiffel.py
+- grep __get__ site_packages
