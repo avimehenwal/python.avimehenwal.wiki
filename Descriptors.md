@@ -48,3 +48,5 @@ property object are quiet similar to descriptors. Another way of doing this. Wit
 - hybrid attributes in SQLAlchemy
 - Tools/demo/eiffel.py
 - grep __get__ site_packages
+
+[Discovering Descriptors](https://www.youtube.com/watch?v=D3-NZXHO5QI)
