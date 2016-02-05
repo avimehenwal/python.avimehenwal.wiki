@@ -7,3 +7,9 @@
 > %(funcName)s Name of function containing the logging call.
 
 > %(lineno)d Source line number where the logging call was issued (if available).
+
+
+``` python
+formatter = logging.Formatter('[%(asctime)s] p%(process)s {%(pathname)s:%(lineno)d}\
+ %(levelname)s - %(message)s','%m-%d %H:%M:%S')
+```
