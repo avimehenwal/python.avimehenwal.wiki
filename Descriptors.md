@@ -50,3 +50,5 @@ property object are quiet similar to descriptors. Another way of doing this. Wit
 - grep __get__ site_packages
 
 [Discovering Descriptors](https://www.youtube.com/watch?v=D3-NZXHO5QI)
+
+[Understanding __get__ and __set__ and Python descriptors](http://stackoverflow.com/questions/3798835/understanding-get-and-set-and-python-descriptors)
