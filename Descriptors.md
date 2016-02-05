@@ -28,7 +28,7 @@ A descriptor is an object that defines at least one of:
 Advantages:
 
 1. Efficiency
-2. Faster access
+2. Faster access , memory optimisation
 3. Lower occupancy
 4. lots and lots of instances for the same class
 
