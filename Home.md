@@ -1,5 +1,6 @@
 ## Pythonic
 
+- In Python 3 all strings are Unicode while in Python 2 strings are bytes by default
 - All generators are iterators BUT not all iterators are generators
 - Generators are usually attached to functions have next() method and yield
 - Iterator creates a list generator generates ONE item at a time for computation
