@@ -1,3 +1,4 @@
+- An attribute is an mutable value descriptors gives you extra control over how attributes work.
 - Descriptors are written heavily in python language implementation.
 - Every python object has an access to its __dict__
 - Descriptors have different behaviours in classes and instances
