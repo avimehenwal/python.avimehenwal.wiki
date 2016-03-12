@@ -31,8 +31,7 @@ Advantages:
 2. Faster access , memory optimisation
 3. Lower occupancy
 4. lots and lots of instances for the same class
-
-- Can't stop user from adding attributes to __dict__ (security issue)
+5. Can't stop user from adding attributes to __dict__ (security issue)
 
 property object are quiet similar to descriptors. Another way of doing this. With property we pass a getter and setter.
 
