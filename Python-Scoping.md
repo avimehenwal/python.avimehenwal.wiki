@@ -9,7 +9,7 @@ Python scoping is easier and little different than other programming languages
 
 **Notice** that if and other looping/branching constructs are not listed - only classes, functions, and modules provide scope in Python, so anything declared in an if block has the same scope as anything decleared outside the block
 
-```
+``` python
 if condition:           # variables in if scope are considered local
   x = 'something'
 else:
