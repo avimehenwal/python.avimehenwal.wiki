@@ -83,3 +83,4 @@ class Pizza(object):
     def get_volume(self):
         return self.compute_volume(self.height, self.radius)
 ```
+#### Efficient Use Cases with abstract, class and static methods
