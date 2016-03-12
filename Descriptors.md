@@ -16,8 +16,8 @@ Attribute search in python:
 A descriptor is an object that defines at least one of:
 
 - \_\_get\_\_()
-- __set__()
-- __delete__()
+- \_\_set\_\_()
+- \_\_delete\_\_()
 
 #### Slots
 - __slots__ = ['x', 'y']
