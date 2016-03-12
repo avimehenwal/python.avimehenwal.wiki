@@ -6,6 +6,7 @@
 - Descriptors takes (instance, class)
 - descriptors doesn't stops users from directly modifying the __dict__ dictionary
 - property object are quiet similar to descriptors. Another way of doing this. With property we pass a getter and setter
+- Examples of built-in descriptors in property, classmethod, staticmethod 
 
 
 Attribute search in python:
