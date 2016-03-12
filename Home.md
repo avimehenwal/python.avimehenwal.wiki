@@ -167,3 +167,5 @@ class DietPizza(BasePizza):
         return ['egg'] + super(DietPizza, self).get_ingredients()
 ```
 In such a case, every pizza you will build by inheriting from BasePizza will have to override the get_ingredients method, but will be able to use the default mechanism to get the ingredient list by using super().
+
+#### Why do we need Abstract methods in the first place ?
