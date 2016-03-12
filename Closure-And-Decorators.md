@@ -98,3 +98,4 @@ hello
 __call__
 hello
 ```
+#### Where to use Functional and Class Decoratores effectively. Use cases
