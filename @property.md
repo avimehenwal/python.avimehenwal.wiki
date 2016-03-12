@@ -1,6 +1,7 @@
 1. Pythonic Getter setter implementation.
 2. Returns a property attribute.
 3. `property(fget=None, fset=None, fdel=None, doc=None)`
+4. The descriptor is how python's property type is implemented. A descriptor simply implements __get__, __set__, etc. and is then added to another class in its definition (as you did above with the Temperature class).
 
 ```python
 # EXAMPLE
