@@ -1,6 +1,6 @@
 * Dynamically updating the class attributes updates all instances irrespective of time instantiated.
 * Dynamic attributes added to instance are NOT passed to class.
-* Attributes could me added/ modified/ deleted dynamically.
+* Attributes could be added/ modified/ deleted dynamically.
 * `getattr()`, `delattr()`, `hasattr()`, `.__dict__`, `vars()`, `dir()`
  
 ``` python
