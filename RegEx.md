@@ -1,1 +1,4 @@
 - The one thing PERL does great is regexes - they're practically built in to the language.  The dominant form of regexes out there now is PCRE - Perl Compatible Regular Expressions
+- but if all you need to do is regexs/string manipulation and text I/O, then perl is an excellent choice
+- [Ragel State Machine Compiler](http://www.colm.net/open-source/ragel/)
+- 
