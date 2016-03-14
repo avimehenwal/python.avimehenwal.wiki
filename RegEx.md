@@ -1,0 +1,1 @@
+- The one thing PERL does great is regexes - they're practically built in to the language.  The dominant form of regexes out there now is PCRE - Perl Compatible Regular Expressions
